@@ -1,0 +1,7 @@
+Network_Monitor Report
+generate:2026-05-20 12:11:26.222578
+
+Protocols:
+TCP:50
+UDP:20
+ICMP:10
